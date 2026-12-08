@@ -12,7 +12,7 @@ Run:  python3 main.py                 # writes entry.txt into /output
 import os
 import sys
 
-JOKE = "My review said 'exceeds expectations'; my raise said 'within budget'."
+JOKE = "Our team has a 'no-blame culture', which is why the post-mortem was titled 'What Dave Did'."
 
 MAX_CHARS = 280
 
